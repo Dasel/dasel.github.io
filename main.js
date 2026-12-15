@@ -83,10 +83,14 @@
   function openProject(p, from) {
     const drives = p.drives || (p.drive ? [p.drive] : []);
     const driveSrc = (id) => `https://drive.google.com/file/d/${id}/preview`;
-    const src = p.video ? `https://www.youtube-nocookie.com/embed/${p.video}?autoplay=1&rel=0`
-      : drives.length ? driveSrc(drives[0]) : "";
-    const switcher = drives.length > 1
-      ? `<div class="vid-switch" role="tablist">${drives.map((id, i) => `<button class="chip${i ? "" : " active"}" role="tab" aria-selected="${!i}" data-src="${driveSrc(id)}">Video ${i + 1}</button>`).join("")}</div>` : "";
+    const sources = [
+      ...(p.video ? [`https://www.youtube-nocookie.com/embed/${p.video}?autoplay=1&rel=0`] : []),
+      ...drives.map(driveSrc),
+    ];
+    const src = sources[0] || "";
+    const label = (i) => (p.videoLabels && p.videoLabels[i]) || `Video ${i + 1}`;
+    const switcher = sources.length > 1
+      ? `<div class="vid-switch" role="tablist">${sources.map((s, i) => `<button class="chip${i ? "" : " active"}" role="tab" aria-selected="${!i}" data-src="${s}">${esc(label(i))}</button>`).join("")}</div>` : "";
     const media = src
       ? `<div class="embed"><iframe src="${src}" title="${esc(p.title)} video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`
       : p.image ? `<div class="embed"><img src="${esc(p.image)}" alt="${esc(p.title)}" style="width:100%;height:100%;object-fit:cover"></div>` : "";
