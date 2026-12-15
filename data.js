@@ -17,7 +17,7 @@ const PROJECTS = [
   { title: "Pattern Matcher", year: "2026", type: "ai", featured: true, image: "img/pattern-matcher.jpg", roles: ["ai"], link: "https://github.com/Dasel/pattern-matcher", linkLabel: "Code on GitHub",
     role: "Developer", tech: ["Python", "FastAPI", "React", "Claude API", "LLM agents"],
     desc: "An engineering memory agent that searches Jira bug history to find how similar problems were fixed before. Describe an incident and it returns a ranked search brief with root cause, the specific change, confidence, affected files, linked PR, the person who fixed it and a verification check. Runs with an LLM through the Anthropic API, or offline with a deterministic scoring engine validated against reference scenarios." },
-  { title: "Antarctica: exergame for polar explorers", year: "2026", type: "serious", roles: ["game", "research"], drive: "1a-tu_VZ6G1uz1eF-46G-8O6nDmUDlao-",
+  { title: "Antarctica: exergame for polar explorers", year: "2026", type: "serious", roles: ["game", "research"], drive: "1a-tu_VZ6G1uz1eF-46G-8O6nDmUDlao-", image: "https://drive.google.com/thumbnail?id=1C80vTEtLchficXyobyufSH8jspQcesa2&sz=w1280",
     role: "Developer · beta", tech: ["Exergame", "Leg movement", "Heart rate monitoring", "Training"],
     desc: "Beta of an exergame for training explorers heading to the South Pole. I'm integrating the player's real leg movement into the core game mechanic, so the gameplay itself becomes part of their physical preparation, and connecting measurement devices such as heart rate monitors to track the player's cardiac response while they train." },
   { title: "Space Invaders in Verse", year: "2025", type: "game", roles: ["game"], drive: "1L8KVB0sAdtBCbMZn5ONKBUnyaRIUm5vJ",
