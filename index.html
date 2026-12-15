@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
   <script>document.documentElement.classList.add('js');try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -26,8 +26,7 @@
     <a class="brand" href="#top" aria-label="David Lopez, back to top">dl</a>
     <nav class="links" aria-label="Sections">
       <a href="#about">About</a>
-      <a href="#serious-games">Serious games</a>
-      <a href="#games">Games</a>
+      <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
@@ -40,8 +39,7 @@
   <div id="sheet" class="sheet" aria-hidden="true">
     <nav aria-label="Menu">
       <a href="#about">About</a>
-      <a href="#serious-games">Serious games</a>
-      <a href="#games">Games</a>
+      <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
@@ -104,20 +102,19 @@
       <p id="tagline">Seven years building games and XR professionally, on top of a research path that turned brain signals and motion capture into play.</p>
     </section>
 
-    <section id="serious-games" class="section">
+    <section id="projects" class="section">
       <div class="head reveal">
-        <h2>Serious games</h2>
-        <p class="muted">Games for rehabilitation, attention training and research, most of them published.</p>
+        <h2>Projects</h2>
+        <p class="muted">Serious games, research prototypes, commercial games and AI tools. Highlights first.</p>
       </div>
-      <div class="grid" id="serious-grid"></div>
-    </section>
-
-    <section id="games" class="section">
-      <div class="head reveal">
-        <h2>Games</h2>
-        <p class="muted">Commercial titles, engine work, game jams and AI tools.</p>
+      <div class="filters reveal" role="radiogroup" aria-label="Filter projects by type">
+        <button class="chip active" data-type="all" role="radio" aria-checked="true">All</button>
+        <button class="chip" data-type="serious" role="radio" aria-checked="false">Serious games</button>
+        <button class="chip" data-type="research" role="radio" aria-checked="false">Research</button>
+        <button class="chip" data-type="game" role="radio" aria-checked="false">Games</button>
+        <button class="chip" data-type="ai" role="radio" aria-checked="false">AI</button>
       </div>
-      <div class="grid" id="games-grid"></div>
+      <div class="grid" id="projects-grid"></div>
     </section>
 
     <section id="publications" class="section">
@@ -163,7 +160,7 @@
     <div id="modal-body"></div>
   </dialog>
 
-  <script src="data.js?v=9"></script>
-  <script src="main.js?v=9"></script>
+  <script src="data.js?v=10"></script>
+  <script src="main.js?v=10"></script>
 </body>
 </html>

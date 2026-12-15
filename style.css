@@ -289,3 +289,9 @@ dialog .close { position: absolute; top: 16px; right: 16px; z-index: 2; backgrou
   .grid, .skills { grid-template-columns: 1fr; }
   .timeline li, .pubs li { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* project filters */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.meta .type { display: inline-flex; align-items: center; gap: 4px; }
+.meta .type i { color: var(--accent); }
+.card[hidden], .more[hidden] { display: none; }

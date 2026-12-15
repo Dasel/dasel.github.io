@@ -30,21 +30,22 @@
   addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
 
   // project cards
+  const TYPE_LABEL = { serious: "Serious game", research: "Research", game: "Game", ai: "AI" };
   const card = (p) => {
     const el = document.createElement("button");
     el.type = "button";
     el.className = "card reveal";
     el.dataset.roles = p.roles.join(" ");
     const play = (p.video || p.drive || p.drives) ? `<span class="play"><i class="ph ph-play"></i></span>` : "";
-    const thumb = p.image
-      ? `<img class="photo" loading="lazy" src="${esc(p.image)}" alt="${esc(p.title)}">${play}`
-      : p.video
-      ? `<img loading="lazy" src="https://i.ytimg.com/vi/${p.video}/hqdefault.jpg" alt="Video still from ${esc(p.title)}">${play}`
+    const still = p.image || (p.video ? `https://i.ytimg.com/vi/${p.video}/hqdefault.jpg`
+      : (p.drive || p.drives) ? `https://drive.google.com/thumbnail?id=${p.drive || p.drives[0]}&sz=w800` : "");
+    const thumb = still
+      ? `<img loading="lazy" src="${esc(still)}" alt="Capture of ${esc(p.title)}">${play}`
       : `<span class="glyph">${initials(p.title)}</span>${play}`;
     el.innerHTML = `
       <div class="thumb">${thumb}</div>
       <div class="card-body">
-        <div class="meta mono"><span>${esc(p.role)}</span><span>${esc(p.year)}</span></div>
+        <div class="meta mono"><span class="type">${p.featured ? '<i class="ph ph-star" title="Highlight"></i>' : ""}${TYPE_LABEL[p.type]}</span><span>${esc(p.year)}</span></div>
         <h3>${esc(p.title)}</h3>
         <p>${esc(p.desc)}</p>
         ${tags(p.tech.slice(0, 4))}
@@ -54,21 +55,28 @@
     el.addEventListener("click", (e) => openProject(p, el));
     return el;
   };
-  SERIOUS_GAMES.forEach((p) => $("#serious-grid").appendChild(card(p)));
-  const gamesGrid = $("#games-grid");
-  const SHOW = 6;
-  GAMES.forEach((p, i) => { const c = card(p); if (i >= SHOW) c.hidden = true; gamesGrid.appendChild(c); });
-  if (GAMES.length > SHOW) {
-    const more = document.createElement("button");
-    more.type = "button";
-    more.className = "btn ghost more";
-    more.innerHTML = `<i class="ph ph-plus"></i>Show all ${GAMES.length} games`;
-    more.addEventListener("click", () => {
-      $$(".card", gamesGrid).forEach((c) => { c.hidden = false; c.classList.add("in"); });
-      more.remove();
-    });
-    gamesGrid.after(more);
-  }
+  const grid = $("#projects-grid");
+  const SHOW = 8;
+  const cards = PROJECTS.map((p) => { const c = card(p); c.dataset.type = p.type; grid.appendChild(c); return c; });
+  let expanded = false, filter = "all";
+  const more = document.createElement("button");
+  more.type = "button";
+  more.className = "btn ghost more";
+  grid.after(more);
+  const layout = () => {
+    const match = cards.filter((c) => filter === "all" || c.dataset.type === filter);
+    cards.forEach((c) => { c.hidden = true; });
+    match.forEach((c, i) => { c.hidden = !expanded && i >= SHOW; if (!c.hidden) c.classList.add("in"); });
+    more.hidden = expanded || match.length <= SHOW;
+    more.innerHTML = `<i class="ph ph-plus"></i>Show all ${match.length} projects`;
+  };
+  more.addEventListener("click", () => { expanded = true; layout(); });
+  $$(".chip[data-type]").forEach((chip) => chip.addEventListener("click", () => {
+    filter = chip.dataset.type;
+    $$(".chip[data-type]").forEach((c) => { const on = c === chip; c.classList.toggle("active", on); c.setAttribute("aria-checked", on); });
+    layout();
+  }));
+  layout();
 
   // modal
   const modal = $("#modal");
