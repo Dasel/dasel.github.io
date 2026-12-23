@@ -1,7 +1,7 @@
 // All site content lives here. Edit this file to add or change entries.
 // roles: "game" (game & XR developer), "research" (HCI researcher), "ai" (AI developer)
 
-// type: "serious" (serious game), "research", "game", "ai" or "support" (Unity support work on other studios' games). featured: shown first with a Highlight mark.
+// type: "serious" (serious game), "research", "game", "ai" or "support" (studio support work on other studios' games). featured: shown first with a Highlight mark.
 // image: a capture for the card. Without one, YouTube videos use their still and Drive videos their thumbnail.
 const PROJECTS = [
   { title: "Motion Health VR", year: "2022–26", type: "serious", featured: true, roles: ["research", "game"], image: "img/motion-health-vr.jpg", drives: ["1vz3JKT9TbaDdzcQONUVsLEO5ffuupSYV", "1kXxy7cO2s0T0qa0Q_g8dfqXRlnYA1905", "1NqZ20Ev46IaqbtQcUeI8BBr_F3vtNnHx"], link: "https://doi.org/10.2196/48900", linkLabel: "Read the paper",
@@ -24,7 +24,7 @@ const PROJECTS = [
     link: "https://github.com/Dasel/space-invaders-verse", linkLabel: "Code on GitHub",
     role: "Developer", tech: ["UEFN", "Verse", "Unreal Engine"],
     desc: "A Space Invaders remake for Fortnite built in UEFN with Verse, split into five small device scripts for config, player, invaders, game loop and HUD." },
-  // Support work at Unity Technologies on other studios' games built with Unity.
+  // Support work on other studios' Unity games, at Unity Technologies (2020–25) and Globant (2025).
   { title: "VRChat", year: "2020–25", type: "support", roles: ["game"], image: "img/vrchat.jpg",
     role: "Software Engineer, Unity Technologies · engine support for VRChat Inc.", tech: ["Unity", "XR", "Bug fixing", "Engine support"],
     desc: "Engine support for the VRChat team, the social VR platform built on Unity. I investigated and fixed engine bugs that the studio reported, reproducing issues in Unity source and helping the team land fixes and workarounds in their builds." },
@@ -40,9 +40,9 @@ const PROJECTS = [
   { title: "Batman: Arkham Shadow", year: "2024", type: "support", roles: ["game"], image: "img/batman-arkham-shadow.jpg",
     role: "Software Engineer, Unity Technologies · fixes and performance for Camouflaj", tech: ["Unity", "XR", "Meta Quest 3", "Performance"],
     desc: "Fixes and performance work for Camouflaj on Batman: Arkham Shadow, the VR action game for Meta Quest 3. I delivered engine fixing solutions and performance improvements for the game on standalone hardware." },
-  { title: "Monopoly GO!", year: "2020–25", type: "support", roles: ["game"], image: "img/monopoly-go.jpg",
-    role: "Software Engineer, Unity Technologies · bug fixing for Scopely", tech: ["Unity", "Mobile", "iOS", "Android"],
-    desc: "Bug fixing for Scopely on Monopoly GO!, the mobile board game played by millions. I tracked down and fixed Unity engine bugs affecting the game on iOS and Android." },
+  { title: "Monopoly GO!", year: "2025", type: "support", roles: ["game"], image: "img/monopoly-go.jpg",
+    role: "Senior Game Developer, Globant · bug fixing for Scopely", tech: ["Unity", "Mobile", "iOS", "Android"],
+    desc: "Bug fixing for Scopely on Monopoly GO!, the mobile board game played by millions. Working at Globant, I tracked down and fixed Unity bugs affecting the game on iOS and Android." },
   { title: "Cities: Skylines II", year: "2023–24", type: "support", roles: ["game"], image: "img/cities-skylines-2.jpg",
     role: "Software Engineer, Unity Technologies · mobile support and optimization for Colossal Order", tech: ["Unity", "DOTS", "Mobile", "Optimization"],
     desc: "Mobile support and optimization for Colossal Order on Cities: Skylines II, the large scale city builder. I worked on making the game run on mobile hardware and on the optimization work that requires." },

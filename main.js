@@ -30,7 +30,7 @@
   addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
 
   // project cards
-  const TYPE_LABEL = { serious: "Serious game", research: "Research", game: "Game", ai: "AI", support: "Unity support" };
+  const TYPE_LABEL = { serious: "Serious game", research: "Research", game: "Game", ai: "AI", support: "Studio support" };
   const card = (p) => {
     const el = document.createElement("button");
     el.type = "button";
