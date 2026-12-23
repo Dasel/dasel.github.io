@@ -1,7 +1,7 @@
 // All site content lives here. Edit this file to add or change entries.
 // roles: "game" (game & XR developer), "research" (HCI researcher), "ai" (AI developer)
 
-// type: "serious" (serious game), "research", "game", "ai" or "support" (studio support on other studios' Unity games, at Unity or Globant; mixed in among own projects, not grouped). featured: shown first with a Highlight mark.
+// type: "serious" (serious game), "research", "game", "ai" or "support" (studio support on other studios' Unity games, at Unity 2020–25 or Globant 2025; mixed in among own projects, not grouped). featured: shown first with a Highlight mark.
 // image: a capture for the card. Without one, YouTube videos use their still and Drive videos their thumbnail.
 const PROJECTS = [
   { title: "Motion Health VR", year: "2022–26", type: "serious", featured: true, roles: ["research", "game"], image: "img/motion-health-vr.jpg", drives: ["1vz3JKT9TbaDdzcQONUVsLEO5ffuupSYV", "1kXxy7cO2s0T0qa0Q_g8dfqXRlnYA1905", "1NqZ20Ev46IaqbtQcUeI8BBr_F3vtNnHx"], link: "https://doi.org/10.2196/48900", linkLabel: "Read the paper",
@@ -20,9 +20,6 @@ const PROJECTS = [
   { title: "Antarctica: exergame for polar explorers", year: "2026", type: "serious", roles: ["game", "research"], drive: "1a-tu_VZ6G1uz1eF-46G-8O6nDmUDlao-", image: "https://drive.google.com/thumbnail?id=1C80vTEtLchficXyobyufSH8jspQcesa2&sz=w1280",
     role: "Developer · beta", tech: ["Exergame", "Leg movement", "Heart rate monitoring", "Training"],
     desc: "Beta of an exergame for training explorers heading to the South Pole. Players cover a trail by moving their legs to reach an exercise goal, and take meditation breaks in forest scenes as part of the training. I'm integrating real leg movement as the core game mechanic, and connecting measurement devices such as heart rate monitors to track the player's cardiac response while they train." },
-  { title: "Monopoly GO!", year: "2024", type: "support", roles: ["game"], image: "img/monopoly-go.jpg",
-    role: "Bug fixing for Scopely", tech: ["Unity", "Mobile", "iOS", "Android"],
-    desc: "Bug fixing for Scopely on Monopoly GO!, the mobile board game played by millions. I tracked down and fixed Unity bugs affecting the game on iOS and Android." },
   { title: "Space Invaders in Verse", year: "2025", type: "game", roles: ["game"], drive: "1L8KVB0sAdtBCbMZn5ONKBUnyaRIUm5vJ",
     link: "https://github.com/Dasel/space-invaders-verse", linkLabel: "Code on GitHub",
     role: "Developer", tech: ["UEFN", "Verse", "Unreal Engine"],
@@ -64,6 +61,9 @@ const PROJECTS = [
   { title: "Adventure Tales: Agua", year: "2019–21", type: "game", roles: ["game"], video: "kS35e_k8NTo",
     role: "Main developer", tech: ["Unity"],
     desc: "In a postapocalyptic world where temple guardians have taken drinkable water from humans, a girl named Lia takes on a great challenge." },
+  { title: "Monopoly GO!", year: "2025", type: "support", roles: ["game"], image: "img/monopoly-go.jpg",
+    role: "Senior Game Developer, Globant · bug fixing for Scopely", tech: ["Unity", "Mobile", "iOS", "Android"],
+    desc: "Bug fixing for Scopely on Monopoly GO!, the mobile board game played by millions. Working at Globant, I tracked down and fixed Unity bugs affecting the game on iOS and Android." },
   { title: "Hola Soy Danny", year: "2019–21", type: "game", roles: ["game"], video: "aKHxTxkXY8s",
     role: "Programmer", tech: ["Unity", "iOS", "Android"],
     desc: "Parody game where YouTuber Daniel Samper meets figures of Colombian politics." },
