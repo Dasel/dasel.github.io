@@ -49,7 +49,7 @@ const PROJECTS = [
   { title: "Adventure Tales: Agua", year: "2019–21", type: "game", roles: ["game"], video: "kS35e_k8NTo",
     role: "Main developer", tech: ["Unity"],
     desc: "In a postapocalyptic world where temple guardians have taken drinkable water from humans, a girl named Lia takes on a great challenge." },
-  { title: "Rec Room", year: "2020–25", type: "support", roles: ["game"], image: "img/rec-room.jpg",
+  { title: "Rec Room", year: "2023", type: "support", roles: ["game"], image: "img/rec-room.jpg",
     role: "Software Engineer, Unity Technologies · project review and XR support for Rec Room Inc.", tech: ["Unity", "XR", "Project review", "Performance"],
     desc: "Project review and XR support for Rec Room, the cross platform social game. I reviewed the Unity project for engine level issues, flagged risks and improvements, and supported the team on XR features across headsets." },
   { title: "Hola Soy Danny", year: "2019–21", type: "game", roles: ["game"], video: "aKHxTxkXY8s",
