@@ -143,7 +143,7 @@
   // photo gallery (native scroll snap carries momentum; buttons step one photo)
   const gal = $("#gallery");
   gal.innerHTML = GALLERY.map((g) => `
-    <figure class="shot${/van-gogh/.test(g.src) ? " wide" : ""}"><div class="ph-frame"><img loading="lazy" src="${esc(g.src)}" alt="${esc(g.alt)}"></div>
+    <figure class="shot${g.wide ? " wide" : ""}"><div class="ph-frame"><img loading="lazy" src="${esc(g.src)}" alt="${esc(g.alt)}"></div>
     <figcaption>${esc(g.caption)}</figcaption></figure>`).join("");
   const step = (dir) => {
     const shot = $(".shot", gal);
