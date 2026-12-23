@@ -132,7 +132,7 @@ const SKILLS = [
 ];
 
 const GALLERY = [
-  { src: "img/event-nov-2026.jpg", wide: true, alt: "David and two others at the BioAdaptive Interface Lab demo table in Brantford with a DJ controller, a laptop, a small white robot and a studio monitor", caption: "BioAdaptive Interface Lab demo in Brantford, November 2026" },
+  { src: "img/event-nov-2026.jpg", wide: true, alt: "David and two others at a demo table during demo day at Wilfrid Laurier University with a DJ controller, a laptop, a small white robot and a studio monitor", caption: "Demo day at Wilfrid Laurier University, Ontario, Canada, November 2026" },
   { src: "img/laurier-workshop.jpg", alt: "David guiding a student wearing a Meta Quest headset during an XR workshop", caption: "Teaching a Unity and XR workshop at Laurier, 2025" },
   { src: "img/vrto-booth.jpg", alt: "David and a colleague at the BioAdaptive Interface Lab booth with headsets and laptops", caption: "Demoing at the BioAdaptive Interface Lab booth, VRTO" },
   { src: "img/eeg-demo.jpg", alt: "David wearing an EEG headband while a biofeedback game records a baseline", caption: "Testing a physiologically adaptive game with EEG" },
